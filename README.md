@@ -65,3 +65,7 @@ Reflects on Jesus’ teaching about resurrection and judgment, emphasizing that 
 ## [Love Is Not a Feeling](love.md)
 
 Explores love as a choice to seek another person’s good through kindness, giving, forgiveness, and service. Drawing on Jesus’ teachings and example, it emphasizes putting care into action even when feelings change or loving others is difficult.
+
+## [Computers Are Word Machines](computer.md)
+
+Explores computers as machines that represent and transform symbols, connecting mathematics, programming, and human language. It presents language models as an extension of these capabilities while distinguishing fluent output from humanlike understanding and reliable knowledge.
