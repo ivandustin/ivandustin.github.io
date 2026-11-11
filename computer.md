@@ -12,7 +12,9 @@ Programming languages make this especially clear. A program expresses instructio
 
 Human language is less restricted. We leave things unsaid, depend on context, and use the same word in different ways. We speak through implication, metaphor, and ambiguity. For much of computing's history, people had to do most of the translation between this flexible language and the formal instructions a computer required.
 
-Language models extend the computer's ability to work across that gap. During training, they learn patterns in language through numerical computation. Text is divided into tokens, those tokens are represented numerically, and mathematical operations produce predictions about what comes next. Through this process, models develop capabilities that let them respond to questions, summarize passages, translate text, and help write programs.
+But ordinary language has patterns too, even when its rules are less explicit than those of a programming language. Words occur in recurring combinations, and their uses vary with context. A computer can work with these patterns without requiring us to turn every sentence into a formal instruction first. This is where language models enter the picture.
+
+A language model is a system trained to predict how text continues. During training, it learns patterns in language through numerical computation. Text is divided into tokens, those tokens are represented numerically, and mathematical operations produce predictions about what comes next. Through this process, models develop capabilities that let them respond to questions, summarize passages, translate text, and help write programs.
 
 Seen this way, language models are a natural extension of computers as symbol-processing machines. The machinery that could already store words and execute formal instructions can now support systems that work with the patterns of ordinary human expression. We can describe an intention in everyday language and receive a useful response without specifying every step ourselves.
 
