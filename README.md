@@ -68,7 +68,7 @@ Explores love as a choice to seek another person’s good through kindness, givi
 
 ## [Computers Are Word Machines](computer.md)
 
-Explores computers as machines that represent and transform symbols, connecting mathematics, programming, and human language. It presents language models as an extension of these capabilities while distinguishing fluent output from humanlike understanding and reliable knowledge.
+Explores computers as machines that represent and transform symbols, connecting mathematics, programming, and human language.
 
 ## [Loving God With All Our Mind](mind.md)
 
